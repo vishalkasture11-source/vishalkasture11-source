@@ -1,6 +1,9 @@
 <h1 align="center">Hi 👋, I'm vishal kasture</h1>
 <h3 align="center">A passionate frontend Aspiring Software Developer | Python & Data Science Enthusiast | Machine Learning Explorer from India 🇮🇳developer from India</h3>
 
+![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=vishalkasture11-source&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=vishalkasture11-source&layout=compact&theme=radical)
+
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=vishalkasture11-source&label=Profile%20views&color=0e75b6&style=flat" alt="vishalkasture11-source" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=vishalkasture11-source" alt="vishalkasture11-source" /></a> </p>
